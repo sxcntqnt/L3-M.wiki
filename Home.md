@@ -1,1 +1,9 @@
-Welcome to the L3-M wiki!
+# Bookie Reports Dashboard
+
+## Latest Report
+- [Latest Report](Latest_Report.md)
+
+## Historical Reports
+- [2025-10-07_03-37](history/2025-10-07_03-37/report.md)
+
+_Updated automatically via GitHub Actions_
