@@ -4,6 +4,7 @@
 - [Latest Report](Latest_Report.md)
 
 ## Historical Reports
+- [2025-10-07_04-17](history/2025-10-07_04-17/report.md)
 - [2025-10-07_04-00](history/2025-10-07_04-00/report.md)
 - [2025-10-07_03-54](history/2025-10-07_03-54/report.md)
 - [2025-10-07_03-37](history/2025-10-07_03-37/report.md)
