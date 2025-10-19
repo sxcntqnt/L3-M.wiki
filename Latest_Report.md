@@ -1,6 +1,6 @@
 # 📊 Latest Bookie Report
 
-**Generated on**: 2025-10-18_23-58 (Branch: main)
+**Generated on**: 2025-10-19_00-00 (Branch: main)
 
 > This report summarizes the latest Diago verification results. See [Historical Reports](Home.md#historical-reports) for past runs.
 
@@ -21,29 +21,31 @@
 ## betgr8 (https://lite.betgr8.com/ke/?force=1#/)
 - BetButton: ❌
 - BetHistory: ❌
-- SportDropdown: ❌
-- DatePicker: ❌
-- SearchButton: ❌
-- Spread: ❌
-- UsernameInput: ❌
+- LiveEvent: ❌
 - PasswordInput: ❌
 - LoginButton: ❌
+- SportDropdown: ❌
+- SearchButton: ❌
 - Moneyline: ❌
+- Spread: ❌
+- UsernameInput: ❌
+- DatePicker: ❌
 - Totals: ❌
 Overall: ❌ Failed
 
 ## betway (https://www.betway.com)
-- BetButton: ❌
-- PasswordInput: ❌
-- DatePicker: ❌
-- Moneyline: ❌
 - Totals: ❌
+- Moneyline: ❌
+- Spread: ❌
+- BetButton: ❌
 - BetHistory: ❌
+- LiveEvent: ❌
 - UsernameInput: ❌
+- PasswordInput: ❌
 - LoginButton: ❌
 - SportDropdown: ❌
+- DatePicker: ❌
 - SearchButton: ❌
-- Spread: ❌
 Overall: ❌ Failed
 
 ## dimbakenya (https://www.dimbakenya.com/)
@@ -55,17 +57,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## ligibet (https://www.ligibet.com)
+- LoginButton: ❌
+- SportDropdown: ❌
 - DatePicker: ❌
 - SearchButton: ❌
 - Moneyline: ❌
-- LoginButton: ❌
-- SportDropdown: ❌
-- Spread: ❌
 - Totals: ❌
-- BetButton: ❌
 - BetHistory: ❌
+- LiveEvent: ❌
 - UsernameInput: ❌
 - PasswordInput: ❌
+- Spread: ❌
+- BetButton: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -77,17 +80,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)
+- Spread: ❌
+- BetHistory: ❌
+- LiveEvent: ❌
+- UsernameInput: ❌
 - PasswordInput: ❌
 - LoginButton: ❌
+- SportDropdown: ❌
 - DatePicker: ❌
 - SearchButton: ❌
-- Spread: ❌
 - Totals: ❌
 - BetButton: ❌
-- UsernameInput: ❌
-- SportDropdown: ❌
 - Moneyline: ❌
-- BetHistory: ❌
 Overall: ❌ Failed
 
 
