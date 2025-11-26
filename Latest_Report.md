@@ -1,6 +1,6 @@
 # 📊 Latest Bookie Report
 
-**Generated on**: 2025-11-26_00-02 (Branch: main)
+**Generated on**: 2025-11-26_00-13 (Branch: main)
 
 > This report summarizes the latest Diago verification results. See [Historical Reports](Home.md#historical-reports) for past runs.
 
@@ -55,6 +55,17 @@
 - FilterOptions.MarketTypeDropdown: ❌
 - FilterOptions.TimeFilter: ❌
 - FilterOptions.ResetFiltersButton: ❌
+- BalanceTracker.BalancePageLink: ❌
+- BalanceTracker.BalanceContainer: ❌
+- BalanceTracker.CurrentBalanceField: ❌
+- BalanceTracker.AvailableBalanceField: ❌
+- BalanceTracker.PendingWithdrawalsField: ❌
+- BalanceTracker.TransactionRowSelector: ❌
+- BalanceTracker.TransactionTypeColumn: ❌
+- BalanceTracker.TransactionAmountColumn: ❌
+- BalanceTracker.TransactionDateColumn: ❌
+- BalanceTracker.FilterByType: ❌
+- BalanceTracker.FilterByDate: ❌
 - BetConfirmation.ConfirmButton: ❌
 - BetConfirmation.ErrorMessage: ❌
 - BetConfirmation.SuccessMessage: ❌
@@ -120,6 +131,17 @@ Overall: ❌ Failed
 - FilterOptions.MarketTypeDropdown: ❌
 - FilterOptions.TimeFilter: ❌
 - FilterOptions.ResetFiltersButton: ❌
+- BalanceTracker.BalancePageLink: ❌
+- BalanceTracker.BalanceContainer: ❌
+- BalanceTracker.CurrentBalanceField: ❌
+- BalanceTracker.AvailableBalanceField: ❌
+- BalanceTracker.PendingWithdrawalsField: ❌
+- BalanceTracker.TransactionRowSelector: ❌
+- BalanceTracker.TransactionTypeColumn: ❌
+- BalanceTracker.TransactionAmountColumn: ❌
+- BalanceTracker.TransactionDateColumn: ❌
+- BalanceTracker.FilterByType: ❌
+- BalanceTracker.FilterByDate: ❌
 - BetConfirmation.ConfirmButton: ❌
 - BetConfirmation.ErrorMessage: ❌
 - BetConfirmation.SuccessMessage: ❌
@@ -193,6 +215,17 @@ Overall: ❌ Failed
 - FilterOptions.MarketTypeDropdown: ❌
 - FilterOptions.TimeFilter: ❌
 - FilterOptions.ResetFiltersButton: ❌
+- BalanceTracker.BalancePageLink: ❌
+- BalanceTracker.BalanceContainer: ❌
+- BalanceTracker.CurrentBalanceField: ❌
+- BalanceTracker.AvailableBalanceField: ❌
+- BalanceTracker.PendingWithdrawalsField: ❌
+- BalanceTracker.TransactionRowSelector: ❌
+- BalanceTracker.TransactionTypeColumn: ❌
+- BalanceTracker.TransactionAmountColumn: ❌
+- BalanceTracker.TransactionDateColumn: ❌
+- BalanceTracker.FilterByType: ❌
+- BalanceTracker.FilterByDate: ❌
 - BetConfirmation.ConfirmButton: ❌
 - BetConfirmation.ErrorMessage: ❌
 - BetConfirmation.SuccessMessage: ❌
@@ -266,6 +299,17 @@ Overall: ❌ Failed
 - FilterOptions.MarketTypeDropdown: ❌
 - FilterOptions.TimeFilter: ❌
 - FilterOptions.ResetFiltersButton: ❌
+- BalanceTracker.BalancePageLink: ❌
+- BalanceTracker.BalanceContainer: ❌
+- BalanceTracker.CurrentBalanceField: ❌
+- BalanceTracker.AvailableBalanceField: ❌
+- BalanceTracker.PendingWithdrawalsField: ❌
+- BalanceTracker.TransactionRowSelector: ❌
+- BalanceTracker.TransactionTypeColumn: ❌
+- BalanceTracker.TransactionAmountColumn: ❌
+- BalanceTracker.TransactionDateColumn: ❌
+- BalanceTracker.FilterByType: ❌
+- BalanceTracker.FilterByDate: ❌
 - BetConfirmation.ConfirmButton: ❌
 - BetConfirmation.ErrorMessage: ❌
 - BetConfirmation.SuccessMessage: ❌
