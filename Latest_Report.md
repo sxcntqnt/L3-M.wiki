@@ -1,6 +1,6 @@
 # 📊 Latest Bookie Report
 
-**Generated on**: 2025-12-06_11-05 (Branch: main)
+**Generated on**: 2025-12-06_11-10 (Branch: main)
 
 > This report summarizes the latest Diago verification results. See [Historical Reports](Home.md#historical-reports) for past runs.
 
@@ -22,6 +22,15 @@
 - Login.UsernameInput: ❌
 - Login.PasswordInput: ❌
 - Login.LoginButton: ❌
+- Login.Modal.Selector: ❌
+- Login.Modal.CloseButton: ❌
+- Login.OtpInput: ❌
+- Login.OtpSubmitButton: ❌
+- Dashboard: ❌
+- UserMenu.LogoutButton: ❌
+- UserMenu.AccountLink: ❌
+- AccountForm.EmailInput: ❌
+- AccountForm.SaveButton: ❌
 - Session.LogoutButton: ❌
 - Session.SessionUserInfo: ❌
 - EventSearch.SportDropdown: ❌
@@ -98,6 +107,15 @@ Overall: ❌ Failed
 - Login.UsernameInput: ❌
 - Login.PasswordInput: ❌
 - Login.LoginButton: ❌
+- Login.Modal.Selector: ❌
+- Login.Modal.CloseButton: ❌
+- Login.OtpInput: ❌
+- Login.OtpSubmitButton: ❌
+- Dashboard: ❌
+- UserMenu.LogoutButton: ❌
+- UserMenu.AccountLink: ❌
+- AccountForm.EmailInput: ❌
+- AccountForm.SaveButton: ❌
 - Session.LogoutButton: ❌
 - Session.SessionUserInfo: ❌
 - EventSearch.SportDropdown: ❌
@@ -182,6 +200,15 @@ Overall: ❌ Failed
 - Login.UsernameInput: ❌
 - Login.PasswordInput: ❌
 - Login.LoginButton: ❌
+- Login.Modal.Selector: ❌
+- Login.Modal.CloseButton: ❌
+- Login.OtpInput: ❌
+- Login.OtpSubmitButton: ❌
+- Dashboard: ❌
+- UserMenu.LogoutButton: ❌
+- UserMenu.AccountLink: ❌
+- AccountForm.EmailInput: ❌
+- AccountForm.SaveButton: ❌
 - Session.LogoutButton: ❌
 - Session.SessionUserInfo: ❌
 - EventSearch.SportDropdown: ❌
@@ -266,6 +293,15 @@ Overall: ❌ Failed
 - Login.UsernameInput: ❌
 - Login.PasswordInput: ❌
 - Login.LoginButton: ❌
+- Login.Modal.Selector: ❌
+- Login.Modal.CloseButton: ❌
+- Login.OtpInput: ❌
+- Login.OtpSubmitButton: ❌
+- Dashboard: ❌
+- UserMenu.LogoutButton: ❌
+- UserMenu.AccountLink: ❌
+- AccountForm.EmailInput: ❌
+- AccountForm.SaveButton: ❌
 - Session.LogoutButton: ❌
 - Session.SessionUserInfo: ❌
 - EventSearch.SportDropdown: ❌
