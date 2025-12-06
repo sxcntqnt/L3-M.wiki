@@ -1,6 +1,6 @@
 # 📊 Latest Bookie Report
 
-**Generated on**: 2025-12-05_02-46 (Branch: main)
+**Generated on**: 2025-12-06_02-27 (Branch: main)
 
 > This report summarizes the latest Diago verification results. See [Historical Reports](Home.md#historical-reports) for past runs.
 
@@ -19,33 +19,33 @@
 ---
 
 ## betgr8 (https://lite.betgr8.com/ke/?force=1#/)
+- Spread: ❌
 - Totals: ❌
+- BetHistory: ❌
+- LoginButton: ❌
+- SportDropdown: ❌
 - BetButton: ❌
 - LiveEvent: ❌
+- UsernameInput: ❌
 - PasswordInput: ❌
-- LoginButton: ❌
 - DatePicker: ❌
 - SearchButton: ❌
 - Moneyline: ❌
-- Spread: ❌
-- BetHistory: ❌
-- UsernameInput: ❌
-- SportDropdown: ❌
 Overall: ❌ Failed
 
 ## betway (https://www.betway.com)
-- LoginButton: ❌
-- Spread: ❌
-- Totals: ❌
-- BetButton: ❌
-- BetHistory: ❌
-- PasswordInput: ❌
 - SportDropdown: ❌
-- DatePicker: ❌
 - SearchButton: ❌
+- Totals: ❌
+- BetHistory: ❌
+- LoginButton: ❌
+- DatePicker: ❌
 - Moneyline: ❌
+- Spread: ❌
+- BetButton: ❌
 - LiveEvent: ❌
 - UsernameInput: ❌
+- PasswordInput: ❌
 Overall: ❌ Failed
 
 ## dimbakenya (https://www.dimbakenya.com/)
@@ -57,18 +57,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## ligibet (https://www.ligibet.com)
-- Totals: ❌
-- BetHistory: ❌
-- LiveEvent: ❌
-- LoginButton: ❌
+- PasswordInput: ❌
 - SportDropdown: ❌
 - DatePicker: ❌
 - SearchButton: ❌
-- Spread: ❌
-- BetButton: ❌
-- UsernameInput: ❌
-- PasswordInput: ❌
 - Moneyline: ❌
+- UsernameInput: ❌
+- LoginButton: ❌
+- Spread: ❌
+- Totals: ❌
+- BetButton: ❌
+- BetHistory: ❌
+- LiveEvent: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -80,18 +80,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)
+- Totals: ❌
 - BetHistory: ❌
-- UsernameInput: ❌
 - LoginButton: ❌
-- Spread: ❌
-- LiveEvent: ❌
-- PasswordInput: ❌
 - SportDropdown: ❌
-- DatePicker: ❌
 - SearchButton: ❌
 - Moneyline: ❌
-- Totals: ❌
 - BetButton: ❌
+- LiveEvent: ❌
+- UsernameInput: ❌
+- PasswordInput: ❌
+- DatePicker: ❌
+- Spread: ❌
 Overall: ❌ Failed
 
 
